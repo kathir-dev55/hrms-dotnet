@@ -1,0 +1,83 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Visual Studio generated files
+Generated Files/
+*.cache
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# Logs and temporary files
+*.log
+logs/
+[Tt]emp/
+[Tt]mp/
+*.tmp
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+appsettings.Local.json
+appsettings.Development.json
+secrets.json
+secrets.*.json
+
+# User-specific settings
+*.user
+*.suo
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+
+# Coverage reports
+coverage/
+coverage-report/
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+artifacts/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local databases (if generated locally)
+*.mdf
+*.ldf
+*.sqlite
+*.db
