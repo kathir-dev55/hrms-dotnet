@@ -1,0 +1,812 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNetMain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\userserviceone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\userserviceone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\repositories\\userrepositoryone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\repositories\\userrepositoryone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\validators\\validationresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\validationresultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\configurations\\dependencyinjectionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\configurations\\dependencyinjectionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\configurations\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\configurations\\jwtconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\authkathirservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\authkathirservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\iauthkathirservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\iauthkathirservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\databasehealthcheckcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\databasehealthcheckcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\configurations\\swaggerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\configurations\\swaggerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\repositories\\unitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\repositories\\unitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\services\\unitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\services\\unitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\validators\\updateuserdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\updateuserdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\validators\\updateemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\updateemployeedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\validators\\loginrequestdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\loginrequestdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\b322bebc-8845-4245-b844-7c15ae5ac8f9_WebApi (2).zip.8f9\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\d05f5f55-57d2-4841-8fd3-b2907982bc64_WebApi (2).zip.c64\\Configurations\\DependencyInjectionConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\configurations\\entityconfigurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\configurations\\entityconfigurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\migrations\\20260822052543_addrolestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\migrations\\20260822052543_addrolestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\tokenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\tokenresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\migrations\\20260822053111_adduserroleforeignkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\migrations\\20260822053111_adduserroleforeignkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|d:\\dotnetmain\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3443C41E-2695-401F-8F81-EA81AD152506}|WebApi\\WebApi.csproj|solutionrelative:webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 134,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 46,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserServiceOne.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\UserServiceOne.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\UserServiceOne.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\UserServiceOne.cs*",
+              "RelativeToolTip": "Webapi\\Services\\UserServiceOne.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwD8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T07:13:07.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Webapi\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "Webapi\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwGsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:24:08.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepositoryOne.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Repositories\\UserRepositoryOne.cs",
+              "RelativeDocumentMoniker": "Webapi\\Repositories\\UserRepositoryOne.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Repositories\\UserRepositoryOne.cs",
+              "RelativeToolTip": "Webapi\\Repositories\\UserRepositoryOne.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T06:19:35.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Webapi\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Webapi\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:57:39.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:48:39.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\UserDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:47:06.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:30:38.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjectionConfiguration.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Configurations\\DependencyInjectionConfiguration.cs",
+              "RelativeDocumentMoniker": "Webapi\\Configurations\\DependencyInjectionConfiguration.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Configurations\\DependencyInjectionConfiguration.cs",
+              "RelativeToolTip": "Webapi\\Configurations\\DependencyInjectionConfiguration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T05:00:11.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthKathirService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\AuthKathirService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\AuthKathirService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\AuthKathirService.cs",
+              "RelativeToolTip": "Webapi\\Services\\AuthKathirService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwDYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:59:10.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthKathirService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\IAuthKathirService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\IAuthKathirService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\IAuthKathirService.cs",
+              "RelativeToolTip": "Webapi\\Services\\IAuthKathirService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:56:50.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\AuthService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\AuthService.cs",
+              "RelativeToolTip": "Webapi\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:40:00.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Webapi\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:39:40.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:38:25.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:38:23.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wB0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:37:31.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DatabaseHealthCheckController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\DatabaseHealthCheckController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\DatabaseHealthCheckController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\DatabaseHealthCheckController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\DatabaseHealthCheckController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T16:37:30.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Webapi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Webapi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-21T09:55:46.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Models\\Unit.cs",
+              "RelativeDocumentMoniker": "Webapi\\Models\\Unit.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Models\\Unit.cs",
+              "RelativeToolTip": "Webapi\\Models\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T06:44:11.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UnitRepository.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Repositories\\UnitRepository.cs",
+              "RelativeDocumentMoniker": "Webapi\\Repositories\\UnitRepository.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Repositories\\UnitRepository.cs",
+              "RelativeToolTip": "Webapi\\Repositories\\UnitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T06:20:20.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UnitService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\UnitService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\UnitService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\UnitService.cs",
+              "RelativeToolTip": "Webapi\\Services\\UnitService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T06:13:23.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitsController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\UnitsController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\UnitsController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\UnitsController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\UnitsController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T06:07:20.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateEmployeeDtoValidator.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "RelativeDocumentMoniker": "Webapi\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "RelativeToolTip": "Webapi\\Validators\\UpdateEmployeeDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T07:41:14.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateRoleDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\UpdateRoleDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\UpdateRoleDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\UpdateRoleDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\UpdateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T07:27:11.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\UpdateEmployeeDto.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T07:26:20.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\IUserService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\IUserService.cs",
+              "RelativeToolTip": "Webapi\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T06:48:02.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\b322bebc-8845-4245-b844-7c15ae5ac8f9_WebApi (2).zip.8f9\\Program.cs",
+              "ToolTip": "C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\b322bebc-8845-4245-b844-7c15ae5ac8f9_WebApi (2).zip.8f9\\Program.cs [Read Only]",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T05:04:47.571Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\TokenService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\TokenService.cs",
+              "RelativeToolTip": "Webapi\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T04:54:18.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DependencyInjectionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\d05f5f55-57d2-4841-8fd3-b2907982bc64_WebApi (2).zip.c64\\Configurations\\DependencyInjectionConfiguration.cs",
+              "ToolTip": "C:\\Users\\KATHIRESAN S\\AppData\\Local\\Temp\\d05f5f55-57d2-4841-8fd3-b2907982bc64_WebApi (2).zip.c64\\Configurations\\DependencyInjectionConfiguration.cs [Read Only]",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-05T04:59:40.802Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20260822052543_AddRolesTable.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Migrations\\20260822052543_AddRolesTable.cs",
+              "RelativeDocumentMoniker": "Webapi\\Migrations\\20260822052543_AddRolesTable.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Migrations\\20260822052543_AddRolesTable.cs",
+              "RelativeToolTip": "Webapi\\Migrations\\20260822052543_AddRolesTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T08:16:01.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "Webapi\\Repositories\\RoleRepository.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "Webapi\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T07:57:40.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\RoleService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\RoleService.cs",
+              "RelativeToolTip": "Webapi\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T06:41:31.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\RolesController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T06:39:19.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20260822053111_AddUserRoleForeignKey.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Migrations\\20260822053111_AddUserRoleForeignKey.cs",
+              "RelativeDocumentMoniker": "Webapi\\Migrations\\20260822053111_AddUserRoleForeignKey.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Migrations\\20260822053111_AddUserRoleForeignKey.cs",
+              "RelativeToolTip": "Webapi\\Migrations\\20260822053111_AddUserRoleForeignKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T06:32:01.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Configurations\\EntityConfigurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Webapi\\Configurations\\EntityConfigurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Configurations\\EntityConfigurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Webapi\\Configurations\\EntityConfigurations\\UserConfiguration.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T06:02:34.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Webapi\\Models\\Role.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Models\\Role.cs",
+              "RelativeToolTip": "Webapi\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T05:50:44.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TokenResult.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\TokenResult.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\TokenResult.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\TokenResult.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\TokenResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T16:41:26.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginRequestDtoValidator.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Validators\\LoginRequestDtoValidator.cs",
+              "RelativeDocumentMoniker": "Webapi\\Validators\\LoginRequestDtoValidator.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Validators\\LoginRequestDtoValidator.cs",
+              "RelativeToolTip": "Webapi\\Validators\\LoginRequestDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T16:09:51.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JwtConfiguration.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Configurations\\JwtConfiguration.cs",
+              "RelativeDocumentMoniker": "Webapi\\Configurations\\JwtConfiguration.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Configurations\\JwtConfiguration.cs",
+              "RelativeToolTip": "Webapi\\Configurations\\JwtConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T05:29:58.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\DTOs\\PagedResult.cs",
+              "RelativeDocumentMoniker": "Webapi\\DTOs\\PagedResult.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\DTOs\\PagedResult.cs",
+              "RelativeToolTip": "Webapi\\DTOs\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T05:29:53.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Webapi\\Models\\User.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Models\\User.cs",
+              "RelativeToolTip": "Webapi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T05:29:29.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SwaggerConfiguration.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Configurations\\SwaggerConfiguration.cs",
+              "RelativeDocumentMoniker": "Webapi\\Configurations\\SwaggerConfiguration.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Configurations\\SwaggerConfiguration.cs",
+              "RelativeToolTip": "Webapi\\Configurations\\SwaggerConfiguration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T05:16:13.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "WebApi.csproj",
+              "DocumentMoniker": "D:\\DotNetMain\\WebApi\\WebApi.csproj",
+              "RelativeDocumentMoniker": "WebApi\\WebApi.csproj",
+              "ToolTip": "D:\\DotNetMain\\WebApi\\WebApi.csproj",
+              "RelativeToolTip": "WebApi\\WebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-02T05:11:35.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateUserDtoValidator.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Validators\\UpdateUserDtoValidator.cs",
+              "RelativeDocumentMoniker": "Webapi\\Validators\\UpdateUserDtoValidator.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Validators\\UpdateUserDtoValidator.cs",
+              "RelativeToolTip": "Webapi\\Validators\\UpdateUserDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T07:58:45.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Webapi\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Webapi\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T16:08:01.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Webapi\\Services\\UserService.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Services\\UserService.cs",
+              "RelativeToolTip": "Webapi\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T15:40:20.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ValidationResultExtensions.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Validators\\ValidationResultExtensions.cs",
+              "RelativeDocumentMoniker": "Webapi\\Validators\\ValidationResultExtensions.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Validators\\ValidationResultExtensions.cs",
+              "RelativeToolTip": "Webapi\\Validators\\ValidationResultExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T17:15:13.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Program.cs",
+              "RelativeDocumentMoniker": "Webapi\\Program.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Program.cs",
+              "RelativeToolTip": "Webapi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T16:22:46.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\DotNetMain\\Webapi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Webapi\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\DotNetMain\\Webapi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Webapi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:50:21.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
